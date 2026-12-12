@@ -1,0 +1,29 @@
+{
+  "$schema": "https://rasa-os.github.io/schema/rasa.schema.v1.json",
+  "contract_version": "1.4.0",
+  "name": "rasa.role.core",
+  "version": "0.1.0",
+  "kind": "role",
+  "nature": "brain",
+  "aliases": [
+    "role-core"
+  ],
+  "description": "RasaOS · Role · Core. The canonical template every role forks from (canon SA-038): a brain told to be someone. prompt.md + role.json at the root (the shape galt publishes and loads, galt ADR 0064), a .claude-plugin manifest, the bin/check-role release gate, and an empty rasa.corpora slot. Not itself a role to load.",
+  "source": {
+    "repo": "https://github.com/RasaOS/role-core",
+    "branch": "main"
+  },
+  "tier": "Pro",
+  "capabilities": [
+    "role.core"
+  ],
+  "permissions": [],
+  "rasa": {
+    "shape_pattern": "role",
+    "role_id": "core",
+    "role_version": 1,
+    "template": true,
+    "corpora": [],
+    "note": "Fork with `galt element new role <id>` (or by hand): rename every `core` to the role id, write prompt.md and role.json, fill rasa.corpora with the corpora the role works on, run bin/check-role. Roles stay narrow: no settings.json, .mcp.json or hooks/, permissions []; gate grants live in role.json and reach a session only through a role assignment a person publishes."
+  }
+}

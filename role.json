@@ -1,0 +1,13 @@
+{
+  "id": "core",
+  "name": "Role template",
+  "summary": "The template every role forks from; replace this with what the role is for",
+  "version": 1,
+  "consumers": [
+    "worker"
+  ],
+  "knowledge": [],
+  "takes": [],
+  "kinds": [],
+  "grants": []
+}

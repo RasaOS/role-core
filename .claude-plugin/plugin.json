@@ -1,0 +1,5 @@
+{
+  "name": "rasa-role-core",
+  "version": "0.1.0",
+  "description": "RasaOS role template (rasa.role.core). Fork it; don't load it."
+}
